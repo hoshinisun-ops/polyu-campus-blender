@@ -30,6 +30,10 @@
 
 主相機 `PolyU_R5C_Flight_60` 保留 1–3600 幀、60 fps 的連續路線。影片的額外六秒導覽、字幕、音樂及後期合成不在本包內。
 
+### 備用下載
+
+網絡不穩時，可分別下載 [model-r7 分支的八個分卷](https://github.com/hoshinisun-ops/polyu-campus-blender/tree/model-r7)，將同名的 `.001` 至 `.008` 放在同一資料夾，使用 7-Zip 開啟第一卷解壓。若只想取得說明及預覽，可使用 `git clone --single-branch --branch main https://github.com/hoshinisun-ops/polyu-campus-blender.git`。
+
 ## 公開版範圍
 
 - 包含 6,011 個物件、4,412 組網格資料及 2,201 個材質。數量按整個檔案統計，包含重用資料及輔助物件。
@@ -50,5 +54,7 @@
 An unofficial, editable Blender model of The Hong Kong Polytechnic University in Hung Hom. The 60-second camera flight travels through the main campus and returns to a wide view from the School of Hotel and Tourism Management. Dimensions, interiors, lighting and the surrounding city are approximate.
 
 Download [the model archive](https://github.com/hoshinisun-ops/polyu-campus-blender/releases/download/r7/PolyU-Campus-R7.zip) under Releases. Extract it and open `PolyU-Campus-R7.blend` in Blender 5.3.1. Start with Solid shading at frame 226. Scrub frames 1–3600 at 60 fps. The preview comes from the graded film. Portraits and photographic reflection maps have been replaced with editable color nodes. Audio, overlays and the film's end guide are excluded.
+
+For interrupted downloads, get [all eight numbered parts](https://github.com/hoshinisun-ops/polyu-campus-blender/tree/model-r7) and open the first with 7-Zip. To clone just the documentation, use `git clone --single-branch --branch main` with this repository's URL.
 
 Credit [hoshinisun-ops](https://github.com/hoshinisun-ops/polyu-campus-blender), link to [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) and indicate changes when sharing. Noncommercial use only. Fonts and third-party rights are covered separately in [NOTICE.md](NOTICE.md).
