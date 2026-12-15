@@ -1,0 +1,25 @@
+name: Assemble verified R7 model
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  upload:
+    if: github.repository == 'hoshinisun-ops/polyu-campus-blender' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Reconstruct the public model and check its SHA-256
+        run: |
+          set -euo pipefail
+          git clone --depth=1 --single-branch --branch model-r7 "https://github.com/$GITHUB_REPOSITORY.git" parts
+          cat parts/PolyU-Campus-R7.zip.00{1..8} > PolyU-Campus-R7.zip
+          echo 'd51fa18d99520e3d7edf59ae3050be571baac7757a0386922376f8b0deba04ea  PolyU-Campus-R7.zip' > PolyU-Campus-R7.zip.sha256
+          sha256sum --check PolyU-Campus-R7.zip.sha256
+          unzip -tq PolyU-Campus-R7.zip
+      - name: Attach the verified archive to the R7 release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload r7 PolyU-Campus-R7.zip PolyU-Campus-R7.zip.sha256 --repo "$GITHUB_REPOSITORY"
