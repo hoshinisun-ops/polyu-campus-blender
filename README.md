@@ -2,7 +2,7 @@
 
 **Blender 5.3 · R8.29A Work · 靜態建模工作版 · CC BY-NC 4.0**
 
-[下載工作版分卷](https://github.com/hoshinisun-ops/polyu-campus-blender/tree/model-r829a-work) · [校園漫遊](https://polyu-campus-walk.hoshinisun.chatgpt.site) · [酒管學院接待前廳](https://polyu-campus-walk.hoshinisun.chatgpt.site/?view=work06) · [English](#english)
+[下載 Blender 工作版（完整 ZIP · 443 MB）](https://github.com/hoshinisun-ops/polyu-campus-blender/releases/download/r8.29a-work/PolyU-Campus-R829A-Work.zip) · [分卷備用](https://github.com/hoshinisun-ops/polyu-campus-blender/tree/model-r829a-work) · [校園漫遊](https://polyu-campus-walk.hoshinisun.chatgpt.site) · [酒管學院接待前廳](https://polyu-campus-walk.hoshinisun.chatgpt.site/?view=work06) · [English](#english)
 
 開啟 `PolyU-Campus-R829A-Work.blend` 時請勾選「載入介面」（Load UI）。頂部分頁 **全校园** 可俯瞰校園，**酒管内部** 直接進入接待前廳。數字鍵盤 0 可切換相機和自由視角。工作版只有一個場景、七個頂層集合和七個常用機位，共 4,348 個場景物件。此版保留材質及建築細節，移除了飛行動畫和已停用的舊版本。公開檔內的肖像和反射照片已換成色彩節點，不依賴外部字型。
 
@@ -65,7 +65,7 @@
 
 ## English
 
-**Static work edition.** [Download all eight parts](https://github.com/hoshinisun-ops/polyu-campus-blender/tree/model-r829a-work) and extract .001 with 7-Zip. Open the Work file with Load UI enabled. The 全校园 and 酒管内部 workspaces open on the campus and the SHTM reception. The single editable scene has seven camera views and no flight animation. Portrait and reflection photos are replaced by editable colors. [Online viewer](https://polyu-campus-walk.hoshinisun.chatgpt.site). The flight edition is archived below.
+**Static work edition.** [Download the model ZIP](https://github.com/hoshinisun-ops/polyu-campus-blender/releases/download/r8.29a-work/PolyU-Campus-R829A-Work.zip) and extract it. Alternatively, [download all eight parts](https://github.com/hoshinisun-ops/polyu-campus-blender/tree/model-r829a-work) and extract .001 with 7-Zip. Open the Work file with Load UI enabled. The 全校园 and 酒管内部 workspaces open on the campus and the SHTM reception. The single editable scene has seven camera views and no flight animation. Portrait and reflection photos are replaced by editable colors. [Online viewer](https://polyu-campus-walk.hoshinisun.chatgpt.site). The flight edition is archived below.
 
 R8.29A revises the Hung Hom approach, library lobby, University Square, Block J, Innovation Tower, X–Z bridge, Block Z gardens and the approach to U Garden. [R7 remains available](https://github.com/hoshinisun-ops/polyu-campus-blender/releases/tag/r7).
 
