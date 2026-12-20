@@ -1,0 +1,25 @@
+name: Assemble verified R829A model
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  upload:
+    if: github.repository == 'hoshinisun-ops/polyu-campus-blender' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Reconstruct the public model and check its SHA-256
+        run: |
+          set -euo pipefail
+          git clone --depth=1 --single-branch --branch model-r829a "https://github.com/$GITHUB_REPOSITORY.git" parts
+          cat parts/PolyU-Campus-R829A.zip.00{1..8} > PolyU-Campus-R829A.zip
+          echo '11e7b66c4a086a5b90396d943d244efb8b1b7b5ca35afed5d8d3a75d3e23a84b  PolyU-Campus-R829A.zip' > PolyU-Campus-R829A.zip.sha256
+          sha256sum --check PolyU-Campus-R829A.zip.sha256
+          unzip -tq PolyU-Campus-R829A.zip
+      - name: Attach the verified archive to the R829A release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload r8.29a PolyU-Campus-R829A.zip PolyU-Campus-R829A.zip.sha256 --repo "$GITHUB_REPOSITORY"
