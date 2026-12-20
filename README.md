@@ -1,8 +1,8 @@
 # 香港理工大學校園三維模型 · PolyU Campus
 
-**Blender 5.3 · BH60R7 · 60 秒飛行路線 · CC BY-NC 4.0**
+**Blender 5.3 · R8.29A · 60 秒飛行路線 · CC BY-NC 4.0**
 
-[下載可編輯模型（ZIP）](https://github.com/hoshinisun-ops/polyu-campus-blender/releases/download/r7/PolyU-Campus-R7.zip) · [版本與檔案](https://github.com/hoshinisun-ops/polyu-campus-blender/releases) · [English](#english)
+[下載可編輯模型（ZIP）](https://github.com/hoshinisun-ops/polyu-campus-blender/releases/download/r8.29a/PolyU-Campus-R829A.zip) · [版本與檔案](https://github.com/hoshinisun-ops/polyu-campus-blender/releases) · [English](#english)
 
 ![賽馬會創新樓的弧形銀色外牆，背景為紅磚校舍與傍晚天空](docs/innovation.png)
 
@@ -12,10 +12,16 @@
 
 這是個人製作的非官方建築視覺化作品。部分尺寸、室內陳設、燈光及周邊樓宇依影像推定，請勿用於測量、施工或導航。
 
+## R8.29A 更新
+
+沿紅磡站方向的平台進入校園，可查看包玉剛圖書館門廳、李嘉誠樓前場及 J 座圓牆兩側的通道。本版也收錄創新樓平台、X–Z 天橋、Z 座花園及 F 座至 U Garden 一帶的修訂。主場景有 6,266 個物件。
+
+[保留的 R7 版本](https://github.com/hoshinisun-ops/polyu-campus-blender/releases/tag/r7)
+
 ## 開啟與探索
 
-1. 下載上方的模型 ZIP，解壓後開啟 `PolyU-Campus-R7.blend`。GitHub 的 **Code → Download ZIP** 只會下載說明、預覽及授權檔。
-2. 建議使用 Blender 5.3.1。主場景為 `PolyU Campus | R7`，開啟時停在第 226 幀的校園全景。按數字鍵盤 **0** 切換相機視角。
+1. 下載上方的模型 ZIP，解壓後開啟 `PolyU-Campus-R829A.blend`。GitHub 的 **Code → Download ZIP** 只會下載說明、預覽及授權檔。
+2. 建議使用 Blender 5.3.0。主場景為 `PolyU Campus | R8.29A`，開啟時停在第 226 幀的校園全景。按數字鍵盤 **0** 切換相機視角。
 3. 將時間軸移至第 1 幀，按空格鍵預覽。場景較大，建議先用實體模式檢視。若播放緩慢，可直接輸入下表幀號。按 **F12** 試算單幀前，建議先降低輸出比例與取樣數。
 
 | 幀號 | 取景 |
@@ -32,29 +38,31 @@
 
 ### 備用下載
 
-網絡不穩時，可分別下載 [model-r7 分支的八個分卷](https://github.com/hoshinisun-ops/polyu-campus-blender/tree/model-r7)，將同名的 `.001` 至 `.008` 放在同一資料夾，使用 7-Zip 開啟第一卷解壓。若只想取得說明及預覽，可使用 `git clone --single-branch --branch main https://github.com/hoshinisun-ops/polyu-campus-blender.git`。
+網絡不穩時，可分別下載 [model-r829a 分支的八個分卷](https://github.com/hoshinisun-ops/polyu-campus-blender/tree/model-r829a)，將同名的 `.001` 至 `.008` 放在同一資料夾，使用 7-Zip 開啟第一卷解壓。若只想取得說明及預覽，可使用 `git clone --single-branch --branch main https://github.com/hoshinisun-ops/polyu-campus-blender.git`。
 
 ## 公開版範圍
 
-- 包含 6,011 個物件、4,412 組網格資料及 2,201 個材質。數量按整個檔案統計，包含重用資料及輔助物件。
+- 包含 6,443 個物件、4,644 組網格資料及 2,293 個材質。數量按整個檔案統計，包含重用資料及輔助物件。
 - 保留榮譽廊展框，九張肖像及三張反射貼圖改用純色節點。需要自行加入圖片時，在著色器編輯器中尋找 `Replace with your own artwork` 或 `Reflection tint`。
-- 內嵌兩款 Noto Sans CJK 字型。已移除內部工作記錄。使用 Blender 5.3.1 停用自動執行後重開，通過缺失檔案檢查。
-- 解壓後可用 `sha256sum -c SHA256SUMS` 驗證模型。Windows 可執行 `Get-FileHash .\PolyU-Campus-R7.blend -Algorithm SHA256`，與 [SHA256SUMS](SHA256SUMS) 比對。
+- 內嵌兩款 Noto Sans CJK 字型。已移除內部工作記錄。使用 Blender 5.3.0 停用自動執行後重開，通過缺失檔案檢查。
+- 解壓後可用 `sha256sum -c SHA256SUMS` 驗證模型。Windows 可執行 `Get-FileHash .\PolyU-Campus-R829A.blend -Algorithm SHA256`，與 [SHA256SUMS](SHA256SUMS) 比對。
 
 ## 授權與署名
 
 原創模型及預覽圖採用 [CC BY-NC 4.0 姓名標示－非商業性](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant) 授權。歡迎非商業分享與修改，請署名、附上來源與授權連結，並註明改動。商業用途請另行取得授權。詳見 [LICENSE](LICENSE) 和 [第三方聲明](NOTICE.md)。
 
-> 香港理工大學校園三維模型 R7 · [hoshinisun-ops](https://github.com/hoshinisun-ops/polyu-campus-blender) · [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
+> 香港理工大學校園三維模型 R8.29A · [hoshinisun-ops](https://github.com/hoshinisun-ops/polyu-campus-blender) · [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
 
 發現模型偏差時，歡迎在 Issues 附上幀號、建築名稱及可公開的參考來源。
 
 ## English
 
+R8.29A revises the Hung Hom approach, library lobby, University Square, Block J, Innovation Tower, X–Z bridge, Block Z gardens and the approach to U Garden. [R7 remains available](https://github.com/hoshinisun-ops/polyu-campus-blender/releases/tag/r7).
+
 An unofficial, editable Blender model of The Hong Kong Polytechnic University in Hung Hom. The 60-second camera flight travels through the main campus and returns to a wide view from the School of Hotel and Tourism Management. Dimensions, interiors, lighting and the surrounding city are approximate.
 
-Download [the model archive](https://github.com/hoshinisun-ops/polyu-campus-blender/releases/download/r7/PolyU-Campus-R7.zip) under Releases. Extract it and open `PolyU-Campus-R7.blend` in Blender 5.3.1. Start with Solid shading at frame 226. Scrub frames 1–3600 at 60 fps. The preview comes from the graded film. Portraits and photographic reflection maps have been replaced with editable color nodes. Audio, overlays and the film's end guide are excluded.
+Download [the model archive](https://github.com/hoshinisun-ops/polyu-campus-blender/releases/download/r8.29a/PolyU-Campus-R829A.zip) under Releases. Extract it and open `PolyU-Campus-R829A.blend` in Blender 5.3.0. Start with Solid shading at frame 226. Scrub frames 1–3600 at 60 fps. The preview comes from the graded film. Portraits and photographic reflection maps have been replaced with editable color nodes. Audio, overlays and the film's end guide are excluded.
 
-For interrupted downloads, get [all eight numbered parts](https://github.com/hoshinisun-ops/polyu-campus-blender/tree/model-r7) and open the first with 7-Zip. To clone just the documentation, use `git clone --single-branch --branch main` with this repository's URL.
+For interrupted downloads, get [all eight numbered parts](https://github.com/hoshinisun-ops/polyu-campus-blender/tree/model-r829a) and open the first with 7-Zip. To clone just the documentation, use `git clone --single-branch --branch main` with this repository's URL.
 
 Credit [hoshinisun-ops](https://github.com/hoshinisun-ops/polyu-campus-blender), link to [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) and indicate changes when sharing. Noncommercial use only. Fonts and third-party rights are covered separately in [NOTICE.md](NOTICE.md).

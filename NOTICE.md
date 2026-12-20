@@ -1,6 +1,6 @@
 # Attribution and third-party rights
 
-**PolyU Campus R7** © hoshinisun-ops. Original model contributions and preview are licensed under [CC BY-NC 4.0](LICENSE).
+**PolyU Campus R7 and R8.29A** © hoshinisun-ops. Original model contributions and preview are licensed under [CC BY-NC 4.0](LICENSE).
 
 ## Architectural context
 
