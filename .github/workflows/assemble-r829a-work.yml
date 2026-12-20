@@ -1,0 +1,30 @@
+name: Assemble verified R8.29A Work
+on:
+  push:
+    tags: ['r8.29a-work']
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'hoshinisun-ops/polyu-campus-blender' && github.ref == 'refs/tags/r8.29a-work'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Verify the exact public split archive and model
+        run: |
+          set -euo pipefail
+          git clone --depth 1 --single-branch --branch model-r829a-work "https://github.com/$GITHUB_REPOSITORY.git" parts
+          test "$(git -C parts rev-parse HEAD)" = 2b886eb1b451539de9979bbf6466f38842cf7f9f
+          cat parts/PolyU-Campus-R829A-Work.zip.00{1..8} > PolyU-Campus-R829A-Work.zip
+          echo '9956a3fa3fdfc442b32ca8a8054fb0fb89b888c96641ebd217762e6289f43b73  PolyU-Campus-R829A-Work.zip' > PolyU-Campus-R829A-Work.zip.sha256
+          sha256sum --check PolyU-Campus-R829A-Work.zip.sha256
+          unzip -tq PolyU-Campus-R829A-Work.zip
+          unzip -q PolyU-Campus-R829A-Work.zip PolyU-Campus-R829A-Work.blend
+          sha256sum --check parts/SHA256SUMS
+      - name: Publish the verified static edition
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create r8.29a-work PolyU-Campus-R829A-Work.zip PolyU-Campus-R829A-Work.zip.sha256 \
+            --verify-tag --repo "$GITHUB_REPOSITORY" --title "PolyU Campus · R8.29A Work | 靜態建模版" \
+            --notes "Blender 5.3 · Open with Load UI enabled. Use 全校园 or 酒管内部 for campus and SHTM reception. Download the model ZIP, not the automatically generated source archives. 本版保留可編輯校園與酒管學院內部，舊飛行版仍可於 r8.29a 下載。 CC BY-NC 4.0."
